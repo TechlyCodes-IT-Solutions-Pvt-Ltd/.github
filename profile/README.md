@@ -1,7 +1,7 @@
 <div align="center">
 
   <!-- Replace the src URL below with your actual hosted logo URL if desired -->
-  <img src="https://techlycodes.com/wp-content/uploads/2024/05/techlycodes-logo.png" alt="TechlyCodes Logo" width="240" />
+  <img src="https://techlycodes.com/wp-content/uploads/2025/05/dsdfsdfs.png" alt="TechlyCodes Logo" width="240" />
 
   <h1>TechlyCodes IT Solutions Pvt. Ltd.</h1>
   <p><strong>Simplify Your Business with Expert Oracle NetSuite ERP & Cloud Solutions</strong></p>
